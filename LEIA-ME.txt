@@ -1,0 +1,14 @@
+NOSSA AVENTURA — 5 ANOS DE NÓS
+
+Para jogar no computador/netbook:
+1. Extraia a pasta do ZIP.
+2. Abra index.html no Chrome ou Edge.
+3. Use as setas ou A/D para andar e Espaço para pular.
+
+Para jogar no celular:
+1. Extraia o ZIP e abra index.html no navegador do celular.
+2. Toque em COMEÇAR.
+3. Use os botões grandes ◀, PULAR e ▶ na tela.
+4. Pode jogar na vertical ou girar o celular para a horizontal, que mostra um cenário mais amplo.
+
+Os botões foram preparados para toque contínuo: segure esquerda/direita para andar e toque em PULAR para saltar. Os sons 8-bit são gerados pelo navegador; talvez seja necessário tocar uma vez na tela para ativar o áudio.
