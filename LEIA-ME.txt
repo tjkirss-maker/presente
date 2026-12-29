@@ -1,14 +1,15 @@
-NOSSA AVENTURA — 5 ANOS DE NÓS
+NOSSA AVENTURA — GABRIELLA & RAFAELL
 
-Para jogar no computador/netbook:
-1. Extraia a pasta do ZIP.
-2. Abra index.html no Chrome ou Edge.
-3. Use as setas ou A/D para andar e Espaço para pular.
+Como abrir no netbook:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta Nossa_Aventura_Gabriella_Faell.
+3. Clique duas vezes em index.html (Chrome ou Edge).
 
-Para jogar no celular:
-1. Extraia o ZIP e abra index.html no navegador do celular.
-2. Toque em COMEÇAR.
-3. Use os botões grandes ◀, PULAR e ▶ na tela.
-4. Pode jogar na vertical ou girar o celular para a horizontal, que mostra um cenário mais amplo.
+Controles:
+- Computador: setas ou A/D para andar; Espaço para pular.
+- Celular: segure ◀ / ▶ e toque em PULAR. Prefira jogar na horizontal.
 
-Os botões foram preparados para toque contínuo: segure esquerda/direita para andar e toque em PULAR para saltar. Os sons 8-bit são gerados pelo navegador; talvez seja necessário tocar uma vez na tela para ativar o áudio.
+Inclui a foto de capa enviada, outras duas fotos, personagens cartoon em poses animadas, corações com efeitos sonoros, ratinho, quiz de casal, calendário com 29/12/2026 e fogos de artifício no final.
+
+Os efeitos sonoros são sintetizados pelo próprio navegador. A música Photograph não é incluída no ZIP.
+
